@@ -1,0 +1,13 @@
+{
+  "description": "Edge cached transit API for RailWhere",
+  "owner": {
+    "username": "vastraaitechnologiesdev",
+    "email": "vastradevofficial@gmail.com"
+  },
+  "record": {
+    "NS": [
+      "armando.ns.cloudflare.com",
+      "samara.ns.cloudflare.com"
+    ]
+  }
+}
